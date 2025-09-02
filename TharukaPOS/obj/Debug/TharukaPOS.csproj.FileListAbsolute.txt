@@ -1,0 +1,246 @@
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.LoginForm.resources
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.LoginForm.resources
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\OneDrive\Desktop\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.LoginForm.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\THARUKA POS BACKUP\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.LoginForm.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.5.30\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.LoginForm.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.7\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DealerForm.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.LoginForm.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.StockForm.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.9\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DealerForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.InvoiceForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.LoginForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SalesForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.StockForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SupplierForm.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.10.pat2\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DealerForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.InvoiceForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.LoginForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ReportsForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentProductUserControl.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentStockUserControl.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DailySalesUserControl.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DealerSalesHistoryUserControl.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.LowStockUserControl.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ProductSalesUserControl.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SalesForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.StockForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SupplierForm.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.17\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DealerForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.InvoiceForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.LoginForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ReportsForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentProductUserControl.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentStockUserControl.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DailySalesUserControl.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DealerSalesHistoryUserControl.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.LowStockUserControl.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ProductSalesUserControl.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SalesForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.UserManagementForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.StockForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SupplierForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.UserDetailForm.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.18\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DealerForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.InvoiceForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.LoginForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.ProductForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ReportsForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentProductUserControl.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentStockUserControl.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DailySalesUserControl.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DealerSalesHistoryUserControl.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.LowStockUserControl.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ProductSalesUserControl.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SalesForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.UserManagementForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.StockForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SupplierForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.UserDetailForm.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\THARUKA POS BACKUP\2025.6.19\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\bin\Debug\Database.mdf
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\bin\Debug\Database_log.ldf
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe.config
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\bin\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.AssemblyReference.cache
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashBoard.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DashboardForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.DealerForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.InvoiceForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.LoginForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ReportsForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentProductUserControl.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.CurrentStockUserControl.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DailySalesUserControl.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.DealerSalesHistoryUserControl.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.LowStockUserControl.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Reports.ProductSalesUserControl.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SalesForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.UserManagementForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.StockForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.SupplierForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.UserDetailForm.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Views.ProductView.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Properties.Resources.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Splashscreen.resources
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.GenerateResource.cache
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.CoreCompileInputs.cache
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.csproj.Up2Date
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.exe
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.pdb
+C:\Users\nirod\source\repos\2025.6.19.lastbest with can add users from bypass\TharukaPOS\TharukaPOS\obj\Debug\TharukaPOS.Forms.Form1.resources
